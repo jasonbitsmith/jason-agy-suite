@@ -1,0 +1,11 @@
+{
+  "name": "jason-agy-suite",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Combined Agy Powertools v2.16.10 + Jason Plus installer for Google Antigravity.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasonbitsmith/jason-agy-suite.git"
+  }
+}

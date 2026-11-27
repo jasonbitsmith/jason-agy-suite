@@ -1,0 +1,14 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "env": {
+    "JASON_AGY_PLUS_VERSION": "1.0.0"
+  },
+  "restart_policy": "always",
+  "display_name": "Jason Plus",
+  "description": "暖纸主题、会话交接、上下文拆解、状态灯和额度提醒。不占用右侧栏。",
+  "has_web_ui": false,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  }
+}

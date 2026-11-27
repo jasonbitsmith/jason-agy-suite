@@ -1,0 +1,138 @@
+/* Jason Plus warm-paper theme.
+ * Color tokens and typography approach adapted from
+ * Anarcadia/chuanban-antigravity-theme-patch (MIT).
+ * Appearance only: no host localization and no extra stats chrome.
+ */
+
+@font-face {
+  font-family: "JasonPlus Serif";
+  src: local("Anthropic Serif"), local("AnthropicSerifText-Regular"), local("Source Han Serif SC"), local("Noto Serif CJK SC"), local("Songti SC"), local("STSong");
+  font-weight: 300 599;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JasonPlus Serif";
+  src: local("Anthropic Serif Bold"), local("AnthropicSerifText-Bold"), local("Source Han Serif SC"), local("Noto Serif CJK SC"), local("Songti SC");
+  font-weight: 600 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JasonPlus UI";
+  src: local("Sarasa UI SC"), local("Sarasa-UI-SC-Regular"), local("更纱黑体 UI SC"), local("PingFang SC"), local("Source Han Sans SC"), local("Noto Sans CJK SC"), local("Hiragino Sans GB"), local("Microsoft YaHei");
+  font-weight: 300 499;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JasonPlus UI";
+  src: local("Sarasa UI SC SemiBold"), local("Sarasa UI SC Bold"), local("更纱黑体 UI SC Bold"), local("PingFang SC"), local("Source Han Sans SC");
+  font-weight: 500 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JasonPlus Mono";
+  src: local("Anthropic Mono"), local("Sarasa Mono SC"), local("Sarasa Term SC"), local("JetBrains Mono"), local("Menlo"), local("PingFang SC");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html.jason-agy-plus-theme,
+html.jason-agy-plus-theme body {
+  --font-sans: "JasonPlus UI", "PingFang SC", "Source Han Sans SC", "Noto Sans CJK SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif !important;
+  --font-serif: "JasonPlus Serif", "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "PingFang SC", serif !important;
+  --font-mono: "JasonPlus Mono", "Sarasa Mono SC", "JetBrains Mono", Menlo, monospace !important;
+  font-family: var(--font-sans) !important;
+}
+
+html.jason-agy-plus-theme :is([data-markdown-root], .prose, .markdown, .select-text) {
+  font-family: var(--font-serif) !important;
+}
+
+html.jason-agy-plus-theme :is(pre, code, kbd, .monaco-editor, .monaco-mouse-cursor-text, [class*="monaco"]) {
+  font-family: var(--font-mono) !important;
+}
+
+/* Light: Claude-like warm paper (Absolutely! tokens) */
+html.jason-agy-plus-theme:not(.jason-agy-plus-dark),
+html.jason-agy-plus-theme:not(.jason-agy-plus-dark) body:not(.dark) {
+  --primary: #D97757 !important;
+  --primary-foreground: #FFFFFF !important;
+  --background: #FCFCFB !important;
+  --body-background: #FCFCFB !important;
+  --content: #FCFCFB !important;
+  --foreground: #1A1A1A !important;
+  --sidebar: #F7F5F0 !important;
+  --shell: #F7F5F0 !important;
+  --vscode-sideBar-background: #F7F5F0 !important;
+  --sidebar-secondary: #ECE9E1 !important;
+  --sidebar-muted: #F2EFE7 !important;
+  --sidebar-border: rgba(0, 0, 0, 0.12) !important;
+  --border: rgba(0, 0, 0, 0.12) !important;
+  --card: #FFFFFF !important;
+  --card-border: rgba(0, 0, 0, 0.12) !important;
+  --muted-foreground: #6B6560 !important;
+  --secondary-foreground: #262422 !important;
+  --ag-seal-chat-border: #DFAC98;
+  --ag-seal-chat-hover-border: #CC876E;
+  --ag-seal-chat-focus-border: #A64229;
+  --ag-send-btn-bg: #D97757;
+  --ag-send-btn-hover-bg: #C86646;
+  --ag-send-btn-border: #C45F40;
+  --ag-sidebar-fg: #262422;
+  --ag-sidebar-selected-fg: #0A0A0A;
+  --link: #A64229 !important;
+}
+
+/* Dark: warm charcoal paper (claude-warm tokens) */
+html.jason-agy-plus-theme.jason-agy-plus-dark,
+html.jason-agy-plus-theme.jason-agy-plus-dark body,
+html.jason-agy-plus-theme body.dark {
+  --primary: #D97757 !important;
+  --primary-foreground: #FFFBF2 !important;
+  --background: #242320 !important;
+  --body-background: #242320 !important;
+  --content: #242320 !important;
+  --foreground: #F3F0E4 !important;
+  --sidebar: #1B1A18 !important;
+  --shell: #1B1A18 !important;
+  --vscode-sideBar-background: #1B1A18 !important;
+  --sidebar-secondary: rgba(243, 240, 228, 0.08) !important;
+  --sidebar-muted: rgba(243, 240, 228, 0.05) !important;
+  --sidebar-border: rgba(243, 240, 228, 0.10) !important;
+  --border: rgba(243, 240, 228, 0.09) !important;
+  --card: #2B2A26 !important;
+  --card-border: rgba(243, 240, 228, 0.10) !important;
+  --muted-foreground: #A39E8D !important;
+  --secondary-foreground: #DAD5C5 !important;
+  --ag-seal-chat-border: #6E4436;
+  --ag-seal-chat-hover-border: #965944;
+  --ag-seal-chat-focus-border: #D97757;
+  --ag-send-btn-bg: #D97757;
+  --ag-send-btn-hover-bg: #E08A6B;
+  --ag-sidebar-fg: #E7E3D4;
+  --ag-sidebar-selected-fg: #FCF9EF;
+  --link: #DFA07E !important;
+}
+
+html.jason-agy-plus-theme :is(#antigravity\.agentSidePanelInputBox, [id="antigravity.agentSidePanelInputBox"], .surface-composer, .surface-composer.bg-card-border) {
+  border: 2px solid var(--ag-seal-chat-border, #DFAC98) !important;
+  box-shadow: none !important;
+}
+
+html.jason-agy-plus-theme :is(#antigravity\.agentSidePanelInputBox, [id="antigravity.agentSidePanelInputBox"], .surface-composer):focus-within {
+  border-color: var(--ag-seal-chat-focus-border, #A64229) !important;
+}
+
+html.jason-agy-plus-theme button[type="submit"],
+html.jason-agy-plus-theme :is(button[aria-label*="Send"], button[aria-label*="发送"]) {
+  background-color: var(--ag-send-btn-bg, #D97757) !important;
+  color: var(--primary-foreground, #fff) !important;
+}

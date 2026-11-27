@@ -1,0 +1,10 @@
+{
+  "name": "jason-agy-plus",
+  "displayName": "Jason Plus",
+  "version": "1.0.0",
+  "description": "暖纸主题、一键会话交接、更细的上下文拆解、四态状态灯和额度不足提醒。与 Agy Powertools 并排使用，不改官方安装包。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我根据刚才的进度做一个交接摘要，开一个新对话继续"
+  ]
+}

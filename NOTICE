@@ -1,0 +1,25 @@
+Jason Agy Suite is a combined distribution of two MIT-licensed projects.
+
+1) Agy Powertools v2.16.10
+   https://github.com/WhiteBr1ck/agy-powertools
+   Copyright (c) 2026 WhiteBr1ck
+   MIT License — see plugins/agy-powertools/LICENSE
+   Vendor notices: plugins/agy-powertools/lib/vendor/NOTICE.txt
+   (react-day-picker, date-fns, date-fns-tz, and a HextaUI calendar
+   interaction; all MIT.)
+
+2) Jason Plus
+   Copyright (c) 2026 Jason Plus contributors
+   MIT License — see plugins/jason-agy-plus/LICENSE
+
+   Appearance color tokens and typography approach were adapted from
+   Anarcadia/chuanban-antigravity-theme-patch, MIT License,
+   Copyright (c) 2026 忒修斯的船板 (Anarcadia).
+
+   The four-state status light idea was inspired by
+   nkjDSLcvanv/antigravity-codex-theme, MIT License,
+   Copyright (c) 2026 Antigravity Codex Theme Contributors.
+
+   Those full license texts are included in plugins/jason-agy-plus/NOTICE.
+
+This suite does not include GPL-licensed code.
